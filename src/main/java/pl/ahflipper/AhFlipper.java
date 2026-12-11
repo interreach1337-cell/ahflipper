@@ -205,7 +205,8 @@ public class AhFlipper implements ClientModInitializer {
         }
         for (int i = 9; i < 36; i++) {
             if (inv.getStack(i).getItem() == item) {
-                mc.interactionManager.clickSlot(mc.player.playerScreenHandler.syncId, i, inv.getSelectedSlot(), SlotActionType.SWAP, mc.player);
+               mc.interactionManager.clickSlot(mc.player.playerScreenHandler.syncId, i, 0, SlotActionType.SWAP, mc.player);
+inv.setSelectedSlot(0);
                 return true;
             }
         }
