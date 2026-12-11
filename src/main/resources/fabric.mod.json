@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "ahflipper",
+  "version": "${version}",
+  "name": "AH Flipper",
+  "description": "Auto kup tanio / sprzedaj drożej na /ah",
+  "environment": "client",
+  "entrypoints": { "client": ["pl.ahflipper.AhFlipper"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.4", "java": ">=21", "fabric-api": "*" }
+}
